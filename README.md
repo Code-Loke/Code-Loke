@@ -1,4 +1,28 @@
-## Hi there 👋
+## Hola ✨
+
+### About me
+Hi! I'm Loke, from Spain\
+I like to read, draw, create comics...
+
+#### Shows I like:
+  Sense8\
+  Doctor Who
+
+#### Books I like
+  The Locked Tomb\
+	Scholomance trilogy\
+  Artemis Fowl
+
+#### Movies I like
+  Matrix (All of them (Yes, all))\
+  Studio Ghibli
+
+### What I'm doing here?
+I'm learning to code!\
+  After years of talking about wanting to learn to code I'm finally starting all by myself :)
+\
+\
+Thanks for reading this!
 
 <!--
 **Code-Loke/Code-Loke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
